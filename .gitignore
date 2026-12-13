@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.streamlit/
+node_modules/
+dist/
+.cursor/
+*.log
+
+# Local vector index (rebuild with: python -m src.ingest.index)
+data/index/**
+!data/index/.gitkeep

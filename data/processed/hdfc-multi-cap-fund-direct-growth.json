@@ -1,0 +1,42 @@
+{
+  "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+  "scheme_name": "HDFC Multi Cap Fund - Direct Growth",
+  "amc": "HDFC",
+  "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
+  "scraped_at": "2026-12-11T06:54:52Z",
+  "page_last_updated": "2026-12-10",
+  "page_last_updated_source": "nav_date",
+  "raw_html_path": "data/raw/hdfc-multi-cap-fund-direct-growth/page.html",
+  "fields": {
+    "expense_ratio": "0.94%",
+    "exit_load": "Exit load of 1% if redeemed within 1 year.",
+    "min_sip": "₹100",
+    "min_investment": "₹100",
+    "lock_in": "unavailable",
+    "riskometer": "Very High Risk",
+    "benchmark": "Nifty 500 Multicap 50:25:25 Total Return Index",
+    "category": "Equity - Multi Cap",
+    "factsheet_url": "unavailable",
+    "statements": "unavailable"
+  },
+  "sections": {
+    "investment_objective": "The scheme seeks to generate long term capital appreciation by investing in equity and equity related securities of large cap, mid cap and small cap companies.",
+    "category_description": "Contra funds follow Contrarian strategy which means investing in stocks in contrast to the prevailing sentiment. Minimum investment in equity is 65%.",
+    "tax_implication": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+    "stamp_duty": "Stamp duty on investment: 0.005% (from July 1st, 2020)",
+    "fund_managers": "Amar Kalkundrikar (since 2025-08-31T18:30:00.000Z): Mr. Kalkundrikar has done B.Com, CA, CFA, and MBA from Columbia Business School. Prior to joining HDFC Asset Management Company Limited, he has worked with Nippon India Mutual Fund, and HDFC AMC. He worked with multiple roles at HDFC MF.; Gopal Agrawal (since 2026-08-31T18:30:00.000Z): Mr.Agrawal is a B.E and MBM. Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.; Bhagyesh Kagalkar (since 2026-08-25T18:30:00.000Z): Mr. Kagalkar is a B.E. (Production) and MMS (Finance) Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.",
+    "exit_load_detail": "Exit load of 1% if redeemed within 1 year.",
+    "minimum_investments_detail": "Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100"
+  },
+  "page_context": {
+    "fund_name": "HDFC Multi Cap Fund",
+    "plan_type": "Direct",
+    "scheme_type": "Growth",
+    "fund_house": "HDFC Mutual Fund",
+    "launch_date": "10-Dec-2021",
+    "stamp_duty": "0.005% (from July 1st, 2020)",
+    "isin": "INF179KC1BS5",
+    "groww_scheme_code": "INF179KC1BS5",
+    "fund_manager": "Amar Kalkundrikar, Gopal Agrawal, Bhagyesh Kagalkar"
+  }
+}

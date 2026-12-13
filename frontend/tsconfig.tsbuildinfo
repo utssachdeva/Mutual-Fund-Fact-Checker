@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/vite-env.d.ts","./src/components/answerpanel.tsx","./src/components/risingline.tsx","./src/lib/pii.ts","./src/lib/schemes.ts"],"version":"5.9.3"}

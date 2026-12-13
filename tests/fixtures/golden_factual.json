@@ -1,0 +1,170 @@
+[
+  {
+    "id": "large_cap_expense_ratio",
+    "query": "What is the expense ratio of HDFC Large Cap Fund - Direct Growth?",
+    "scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "attribute": "expense_ratio",
+    "section": null,
+    "expected_type": "answer",
+    "expected_field": "expense_ratio",
+    "mock_draft": "The expense ratio (TER) of HDFC Large Cap Fund - Direct Growth is {value}."
+  },
+  {
+    "id": "mid_cap_expense_ratio",
+    "query": "How much is the TER of HDFC Mid Cap Fund Direct Growth?",
+    "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+    "attribute": "expense_ratio",
+    "section": null,
+    "expected_type": "answer",
+    "expected_field": "expense_ratio",
+    "mock_draft": "HDFC Mid Cap Fund - Direct Growth has an expense ratio (TER) of {value}."
+  },
+  {
+    "id": "small_cap_expense_ratio",
+    "query": "What is the expense ratio for HDFC Small Cap Fund Direct Growth?",
+    "scheme_id": "hdfc-small-cap-fund-direct-growth",
+    "attribute": "expense_ratio",
+    "section": null,
+    "expected_type": "answer",
+    "expected_field": "expense_ratio",
+    "mock_draft": "HDFC Small Cap Fund - Direct Growth has an expense ratio of {value}."
+  },
+  {
+    "id": "silver_expense_ratio",
+    "query": "What is the expense ratio of HDFC Silver ETF FoF Direct Growth?",
+    "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+    "attribute": "expense_ratio",
+    "section": null,
+    "expected_type": "answer",
+    "expected_field": "expense_ratio",
+    "mock_draft": "The expense ratio of HDFC Silver ETF FoF - Direct Growth is {value}."
+  },
+  {
+    "id": "multi_cap_expense_ratio",
+    "query": "What is the expense ratio of HDFC Multi Cap Fund Direct Growth?",
+    "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+    "attribute": "expense_ratio",
+    "section": null,
+    "expected_type": "answer",
+    "expected_field": "expense_ratio",
+    "mock_draft": "HDFC Multi Cap Fund - Direct Growth has an expense ratio of {value}."
+  },
+  {
+    "id": "mid_cap_exit_load",
+    "query": "What is the exit load for HDFC Mid Cap Fund - Direct Growth?",
+    "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+    "attribute": "exit_load",
+    "section": null,
+    "expected_type": "answer",
+    "expected_field": "exit_load",
+    "mock_draft": "For HDFC Mid Cap Fund - Direct Growth: {value}"
+  },
+  {
+    "id": "silver_exit_load",
+    "query": "What is the exit load of HDFC Silver ETF FoF?",
+    "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+    "attribute": "exit_load",
+    "section": null,
+    "expected_type": "answer",
+    "expected_field": "exit_load",
+    "mock_draft": "For HDFC Silver ETF FoF - Direct Growth: {value}"
+  },
+  {
+    "id": "small_cap_min_sip",
+    "query": "What is the minimum SIP amount for HDFC Small Cap Fund - Direct Growth?",
+    "scheme_id": "hdfc-small-cap-fund-direct-growth",
+    "attribute": "min_sip",
+    "section": null,
+    "expected_type": "answer",
+    "expected_field": "min_sip",
+    "mock_draft": "The minimum SIP for HDFC Small Cap Fund - Direct Growth is {value}."
+  },
+  {
+    "id": "large_cap_riskometer",
+    "query": "What is the riskometer level of HDFC Large Cap Fund Direct Growth?",
+    "scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "attribute": "riskometer",
+    "section": null,
+    "expected_type": "answer",
+    "expected_field": "riskometer",
+    "mock_draft": "The riskometer level of HDFC Large Cap Fund - Direct Growth is {value}."
+  },
+  {
+    "id": "multi_cap_benchmark",
+    "query": "What is the benchmark of HDFC Multi Cap Fund Direct Growth?",
+    "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+    "attribute": "benchmark",
+    "section": null,
+    "expected_type": "answer",
+    "expected_field": "benchmark",
+    "mock_draft": "The benchmark for HDFC Multi Cap Fund - Direct Growth is {value}."
+  },
+  {
+    "id": "silver_category",
+    "query": "What category does HDFC Silver ETF FoF Direct Growth belong to?",
+    "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+    "attribute": "category",
+    "section": null,
+    "expected_type": "answer",
+    "expected_field": "category",
+    "mock_draft": "HDFC Silver ETF FoF - Direct Growth belongs to the {value} category."
+  },
+  {
+    "id": "silver_investment_objective",
+    "query": "What is the investment objective of HDFC Silver ETF FoF?",
+    "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+    "attribute": null,
+    "section": "investment_objective",
+    "expected_type": "answer",
+    "expected_section": "investment_objective",
+    "mock_draft": "{value}"
+  },
+  {
+    "id": "multi_cap_fund_managers",
+    "query": "Who manages HDFC Multi Cap Fund?",
+    "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+    "attribute": null,
+    "section": "fund_managers",
+    "expected_type": "answer",
+    "expected_section": "fund_managers",
+    "mock_draft": "HDFC Multi Cap Fund - Direct Growth is managed by Amar Kalkundrikar and Dhruv Muchhal."
+  },
+  {
+    "id": "large_cap_tax_implication",
+    "query": "What is the tax implication for HDFC Large Cap Fund?",
+    "scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "attribute": null,
+    "section": "tax_implication",
+    "expected_type": "answer",
+    "expected_section": "tax_implication",
+    "mock_draft": "{value}"
+  },
+  {
+    "id": "large_cap_stamp_duty",
+    "query": "What is the stamp duty for HDFC Large Cap Fund?",
+    "scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "attribute": null,
+    "section": "stamp_duty",
+    "expected_type": "answer",
+    "expected_section": "stamp_duty",
+    "mock_draft": "The stamp duty on investment is 0.005%."
+  },
+  {
+    "id": "large_cap_lock_in_unavailable",
+    "query": "What is the lock-in period of HDFC Large Cap Fund Direct Growth?",
+    "scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "attribute": "lock_in",
+    "section": null,
+    "expected_type": "refusal",
+    "expected_field": "lock_in"
+  },
+  {
+    "id": "mid_cap_statements_unavailable",
+    "query": "How do I download the capital gains statement for HDFC Mid Cap Fund?",
+    "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+    "attribute": "statements",
+    "section": null,
+    "expected_type": "refusal",
+    "expected_field": "statements"
+  }
+]

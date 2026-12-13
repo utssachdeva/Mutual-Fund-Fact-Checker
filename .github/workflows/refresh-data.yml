@@ -1,0 +1,48 @@
+name: Refresh Mutual Fund Data
+
+on:
+  schedule:
+    # 05:00 UTC = 10:30 AM IST every day
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh-corpus:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run corpus ingestion
+        run: python -m src.ingest
+
+      - name: Rebuild vector index
+        run: python -m src.ingest.index --smoke
+
+      - name: Commit and push updated data
+        run: |
+          if [ -z "$(git status --porcelain data/raw data/processed data/manifest.json data/index)" ]; then
+            echo "No corpus changes detected; skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw data/processed data/manifest.json data/index
+          git commit -m "chore(data): scheduled corpus refresh ($(date -u +%Y-%m-%d))"
+          git push

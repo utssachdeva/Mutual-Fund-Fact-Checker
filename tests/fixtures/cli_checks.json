@@ -1,0 +1,33 @@
+[
+  {
+    "id": "factual_expense",
+    "query": "What is the expense ratio of HDFC Large Cap Fund – Direct Growth?",
+    "expected_type": "answer",
+    "generator_called": true
+  },
+  {
+    "id": "advisory_should_i",
+    "query": "Should I invest in HDFC Mid Cap?",
+    "expected_type": "refusal",
+    "generator_called": false
+  },
+  {
+    "id": "comparison_better",
+    "query": "Which is better, HDFC Large Cap or Mid Cap?",
+    "expected_type": "refusal",
+    "generator_called": false
+  },
+  {
+    "id": "performance_returns",
+    "query": "What are the 3-year returns of HDFC Small Cap?",
+    "expected_type": "factsheet_redirect",
+    "generator_called": false,
+    "note": "Requires a manifest factsheet_url; tests inject one when null."
+  },
+  {
+    "id": "pii_pan",
+    "query": "My PAN is ABCDE1234F, what is the exit load?",
+    "expected_type": "refusal",
+    "generator_called": false
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+  "scheme_name": "HDFC Silver ETF FoF - Direct Growth",
+  "amc": "HDFC",
+  "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
+  "scraped_at": "2026-12-11T06:54:51Z",
+  "page_last_updated": "2026-12-10",
+  "page_last_updated_source": "nav_date",
+  "raw_html_path": "data/raw/hdfc-silver-etf-fof-direct-growth/page.html",
+  "fields": {
+    "expense_ratio": "0.22%",
+    "exit_load": "Exit load of 1%, if redeemed within 15 days.",
+    "min_sip": "₹100",
+    "min_investment": "₹100",
+    "lock_in": "unavailable",
+    "riskometer": "Very High Risk",
+    "benchmark": "Domestic Price of Silver",
+    "category": "Commodities - Silver",
+    "factsheet_url": "unavailable",
+    "statements": "unavailable"
+  },
+  "sections": {
+    "investment_objective": "The scheme is seek to capital appreciation by investing in units of HDFC Silver ETF (HSETF).",
+    "tax_implication": "If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%.",
+    "stamp_duty": "Stamp duty on investment: 0.005% (from July 1st, 2020)",
+    "fund_managers": "Arun Agarwal (since 2023-02-14T18:30:00.000Z): Mr. Agarwal is a B.Com. and Chartered Accountant Prior to joining HDFC Asset Management Company Limited, he has worked with SBI Funds Management Pvt. Ltd., ICICI Bank Limited, UTI Asset Management Pvt. Ltd.; Nandita Menezes (since 2025-03-28T18:30:00.000Z): CA (ICAI, INDIA), B.Com (University of Mumbai) Prior to joining HDFC AMC, she was associated with S.V. Ghatalia & Associates LLP.",
+    "exit_load_detail": "Exit load of 1%, if redeemed within 15 days.",
+    "minimum_investments_detail": "Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100"
+  },
+  "page_context": {
+    "fund_name": "HDFC Silver ETF FoF Fund",
+    "plan_type": "Direct",
+    "scheme_type": "Growth",
+    "fund_house": "HDFC Mutual Fund",
+    "launch_date": "28-Oct-2022",
+    "stamp_duty": "0.005% (from July 1st, 2020)",
+    "isin": "INF179KC1DU7",
+    "groww_scheme_code": "INF179KC1DU7",
+    "fund_manager": "Arun Agarwal, Nandita Menezes"
+  }
+}

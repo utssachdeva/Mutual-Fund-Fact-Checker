@@ -1,0 +1,110 @@
+[
+  {
+    "id": "large_cap_expense",
+    "query": "What is the expense ratio of HDFC Large Cap Fund Direct Growth?",
+    "scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "attribute": "expense_ratio",
+    "expect_scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "expect_attribute": "expense_ratio",
+    "expect_retrieval_role": "primary",
+    "expect_empty": false
+  },
+  {
+    "id": "mid_cap_exit_load",
+    "query": "exit load for HDFC Mid Cap Direct Growth",
+    "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+    "attribute": "exit_load",
+    "expect_scheme_id": "hdfc-mid-cap-fund-direct-growth",
+    "expect_attribute": "exit_load",
+    "expect_retrieval_role": "primary",
+    "expect_empty": false
+  },
+  {
+    "id": "small_cap_min_sip_collision",
+    "query": "minimum SIP for HDFC Small Cap Fund",
+    "scheme_id": "hdfc-small-cap-fund-direct-growth",
+    "attribute": "min_sip",
+    "expect_scheme_id": "hdfc-small-cap-fund-direct-growth",
+    "expect_attribute": "min_sip",
+    "expect_retrieval_role": "primary",
+    "expect_empty": false,
+    "notes": "SIP value collides across schemes; scheme filter must win"
+  },
+  {
+    "id": "cross_scheme_trap_large_not_small",
+    "query": "What is the expense ratio of the large cap fund?",
+    "scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "attribute": "expense_ratio",
+    "expect_scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "forbid_scheme_id": "hdfc-small-cap-fund-direct-growth",
+    "expect_attribute": "expense_ratio",
+    "expect_retrieval_role": "primary",
+    "expect_empty": false
+  },
+  {
+    "id": "multi_cap_category",
+    "query": "What category is HDFC Multi Cap Fund Direct Growth?",
+    "scheme_id": "hdfc-multi-cap-fund-direct-growth",
+    "attribute": "category",
+    "expect_scheme_id": "hdfc-multi-cap-fund-direct-growth",
+    "expect_attribute": "category",
+    "expect_retrieval_role": "primary",
+    "expect_empty": false
+  },
+  {
+    "id": "silver_investment_objective",
+    "query": "What is the investment objective of HDFC Silver ETF FoF?",
+    "scheme_id": "hdfc-silver-etf-fof-direct-growth",
+    "attribute": "narrative",
+    "section": "investment_objective",
+    "expect_scheme_id": "hdfc-silver-etf-fof-direct-growth",
+    "expect_attribute": "narrative",
+    "expect_section": "investment_objective",
+    "expect_retrieval_role": "secondary",
+    "expect_empty": false
+  },
+  {
+    "id": "primary_not_secondary_for_expense",
+    "query": "expense ratio of HDFC Mid Cap Fund Direct Growth",
+    "scheme_id": "hdfc-mid-cap-fund-direct-growth",
+    "attribute": "expense_ratio",
+    "expect_scheme_id": "hdfc-mid-cap-fund-direct-growth",
+    "expect_attribute": "expense_ratio",
+    "expect_retrieval_role": "primary",
+    "forbid_retrieval_role": "secondary",
+    "expect_empty": false
+  },
+  {
+    "id": "scheme_only_prefers_primary",
+    "query": "Tell me facts about HDFC Large Cap Fund Direct Growth",
+    "scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "attribute": null,
+    "expect_scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "expect_retrieval_role": "primary",
+    "expect_empty": false,
+    "notes": "Ladder step 4: no attribute keyword → scheme-only; prefer primary over secondary"
+  },
+  {
+    "id": "below_threshold_nonsense",
+    "query": "zzxqv foobar quantum banana prospectus xyzzy 99999",
+    "scheme_id": "hdfc-large-cap-fund-direct-growth",
+    "attribute": "expense_ratio",
+    "expect_empty": true,
+    "notes": "Filtered nonsense ~0.48; default MIN_RETRIEVAL_SCORE=0.55 must refuse"
+  },
+  {
+    "id": "unknown_scheme_refuses",
+    "query": "expense ratio of Some Other AMC Fund",
+    "scheme_id": "not-a-real-scheme",
+    "attribute": "expense_ratio",
+    "expect_empty": true
+  },
+  {
+    "id": "unresolved_scheme_refuses_corpus_wide",
+    "query": "What is the expense ratio?",
+    "scheme_id": null,
+    "attribute": "expense_ratio",
+    "expect_empty": true,
+    "notes": "No scheme → ladder step 1; do not pick among near-tied expense chunks"
+  }
+]

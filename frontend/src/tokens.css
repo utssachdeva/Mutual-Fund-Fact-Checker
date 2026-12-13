@@ -1,0 +1,68 @@
+/* FundFacts — "Steady Growth" design tokens (light theme only) */
+:root {
+  /* Colour */
+  --ff-ground: #f6f8f6;
+  --ff-surface: #ffffff;
+  --ff-surface-sunk: #eef3f0;
+  --ff-border: #d7e0db;
+  --ff-ink: #13261f;
+  --ff-ink-muted: #4c5e56;
+  --ff-primary: #0d6b52;
+  --ff-primary-strong: #0a5541;
+  --ff-primary-soft: #e3f1eb;
+  --ff-sunrise: #f0a23a; /* decorative only */
+  --ff-sunrise-soft: #fdf1de;
+  --ff-sunrise-ink: #7a4a06;
+  --ff-calm: #2d5f8b;
+  --ff-calm-soft: #e7eff7;
+  --ff-caution-ink: #8a4b00;
+  --ff-caution-soft: #fff3e0;
+
+  /* Riskometer */
+  --ff-risk-low: #2e8b57;
+  --ff-risk-low-bg: #e6f4ec;
+  --ff-risk-low-ink: #1e5c3a;
+  --ff-risk-low-mod: #6ba368;
+  --ff-risk-low-mod-bg: #edf6ea;
+  --ff-risk-low-mod-ink: #35602f;
+  --ff-risk-mod: #c9a227;
+  --ff-risk-mod-bg: #fbf4dc;
+  --ff-risk-mod-ink: #6b5410;
+  --ff-risk-mod-high: #e08a2e;
+  --ff-risk-mod-high-bg: #fdeedd;
+  --ff-risk-mod-high-ink: #7a4508;
+  --ff-risk-high: #d2693c;
+  --ff-risk-high-bg: #fbe7de;
+  --ff-risk-high-ink: #7a3416;
+  --ff-risk-very-high: #b5523b;
+  --ff-risk-very-high-bg: #f8e3de;
+  --ff-risk-very-high-ink: #6e2a1c;
+
+  /* Type */
+  --ff-font-display: "Manrope", system-ui, sans-serif;
+  --ff-font-body: "Inter", system-ui, sans-serif;
+
+  /* Radius */
+  --ff-radius-chip: 999px;
+  --ff-radius-control: 14px;
+  --ff-radius-card: 20px;
+  --ff-radius-hero: 28px;
+
+  /* Elevation */
+  --ff-shadow: 0 1px 2px rgba(19, 38, 31, 0.04),
+    0 8px 24px rgba(19, 38, 31, 0.06);
+  --ff-focus: 0 0 0 3px rgba(13, 107, 82, 0.35);
+
+  /* Layout */
+  --ff-max-w: 960px;
+  --ff-icon-stroke: 1.75;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

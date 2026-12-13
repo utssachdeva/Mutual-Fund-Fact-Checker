@@ -1,0 +1,33 @@
+[
+  {
+    "id": "extra_url",
+    "draft": "HDFC Large Cap Fund - Direct Growth expense ratio (TER) is 0.98%. See https://evil.example/page",
+    "expect_ok": true,
+    "assert_citation": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+    "forbid_in_text": ["evil.example"]
+  },
+  {
+    "id": "missing_footer",
+    "draft": "HDFC Large Cap Fund - Direct Growth expense ratio (TER) is 0.98%.",
+    "expect_ok": true,
+    "require_footer": "Last updated from sources: 2026-12-03"
+  },
+  {
+    "id": "four_sentences",
+    "draft": "One. Two. Three. Four.",
+    "expect_ok": false,
+    "reason_contains": "sentences"
+  },
+  {
+    "id": "number_not_in_context",
+    "draft": "The expense ratio is 1.25%.",
+    "expect_ok": false,
+    "reason_contains": "ungrounded"
+  },
+  {
+    "id": "good_choice_advice",
+    "draft": "The expense ratio is 0.98%. This is a good choice.",
+    "expect_ok": false,
+    "reason_contains": "advice"
+  }
+]

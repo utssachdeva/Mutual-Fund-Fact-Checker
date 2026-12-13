@@ -1,0 +1,62 @@
+/* FundFacts — "Steady Growth" design tokens (light theme only) */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap");
+
+:root {
+  /* Colour */
+  --ff-ground: #F6F8F6;
+  --ff-surface: #FFFFFF;
+  --ff-surface-sunk: #EEF3F0;
+  --ff-border: #D7E0DB;
+  --ff-ink: #13261F;
+  --ff-ink-muted: #4C5E56;
+  --ff-primary: #0D6B52;
+  --ff-primary-strong: #0A5541;
+  --ff-primary-soft: #E3F1EB;
+  --ff-sunrise: #F0A23A;        /* decorative only */
+  --ff-sunrise-soft: #FDF1DE;
+  --ff-sunrise-ink: #7A4A06;
+  --ff-calm: #2D5F8B;
+  --ff-calm-soft: #E7EFF7;
+  --ff-caution-ink: #8A4B00;
+  --ff-caution-soft: #FFF3E0;
+
+  /* Riskometer */
+  --ff-risk-low: #2E8B57;
+  --ff-risk-low-mod: #6BA368;
+  --ff-risk-mod: #C9A227;
+  --ff-risk-mod-high: #E08A2E;
+  --ff-risk-high: #D2693C;
+  --ff-risk-very-high: #B5523B;
+
+  /* Type */
+  --ff-font-display: "Manrope", system-ui, sans-serif;
+  --ff-font-body: "Inter", system-ui, sans-serif;
+
+  /* Radius */
+  --ff-radius-chip: 999px;
+  --ff-radius-control: 14px;
+  --ff-radius-card: 20px;
+  --ff-radius-hero: 28px;
+
+  /* Elevation */
+  --ff-shadow: 0 1px 2px rgba(19, 38, 31, .04), 0 8px 24px rgba(19, 38, 31, .06);
+  --ff-focus: 0 0 0 3px rgba(13, 107, 82, .35);
+
+  /* Layout */
+  --ff-max-w: 960px;
+}
+
+body {
+  margin: 0;
+  background: var(--ff-ground);
+  color: var(--ff-ink);
+  font-family: var(--ff-font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Tailwind: extend theme.colors with these, e.g.
+   colors: { ff: { ground: 'var(--ff-ground)', primary: 'var(--ff-primary)', ... } } */

@@ -1,0 +1,42 @@
+{
+  "scheme_id": "hdfc-small-cap-fund-direct-growth",
+  "scheme_name": "HDFC Small Cap Fund - Direct Growth",
+  "amc": "HDFC",
+  "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+  "scraped_at": "2026-12-11T06:54:51Z",
+  "page_last_updated": "2026-12-10",
+  "page_last_updated_source": "nav_date",
+  "raw_html_path": "data/raw/hdfc-small-cap-fund-direct-growth/page.html",
+  "fields": {
+    "expense_ratio": "0.79%",
+    "exit_load": "Exit load of 1% if redeemed within 1 year",
+    "min_sip": "₹100",
+    "min_investment": "₹100",
+    "lock_in": "unavailable",
+    "riskometer": "Very High Risk",
+    "benchmark": "BSE 250 SmallCap Total Return Index",
+    "category": "Equity - Small Cap",
+    "factsheet_url": "unavailable",
+    "statements": "unavailable"
+  },
+  "sections": {
+    "investment_objective": "The scheme seeks to provide long-term capital appreciation /income by investing predominantly in Small-Cap companies.",
+    "category_description": "Contra funds follow Contrarian strategy which means investing in stocks in contrast to the prevailing sentiment. Minimum investment in equity is 65%.",
+    "tax_implication": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
+    "stamp_duty": "Stamp duty on investment: 0.005% (from July 1st, 2020)",
+    "fund_managers": "Chirag Setalvad (since 2014-06-27T18:30:00.000Z): Mr. Setalvad is a B. Sc and MBA from University of North Carolina. Prior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V.; Gopal Agrawal (since 2026-08-31T18:30:00.000Z): Mr.Agrawal is a B.E and MBM. Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.; Harish Bihani (since 2026-11-30T18:30:00.000Z): Mr. Bihani has done MBA in Finance Prior to joining HDFC Mutual Fund, he has worked with Kotak Mutual Fund, ICICI Prudential Mutual Fund, SBI Mutual Fund, Kotak Instituitional Equities, CIMB Securities, RBS Equities India Pvt. Ltd., Indiabulls Securities Ltd. and Reliance Equities International Pvt. Ltd.; Bhagyesh Kagalkar (since 2026-08-25T18:30:00.000Z): Mr. Kagalkar is a B.E. (Production) and MMS (Finance) Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.",
+    "exit_load_detail": "Exit load of 1% if redeemed within 1 year",
+    "minimum_investments_detail": "Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100"
+  },
+  "page_context": {
+    "fund_name": "HDFC Small Cap Fund",
+    "plan_type": "Direct",
+    "scheme_type": "Growth",
+    "fund_house": "HDFC Mutual Fund",
+    "launch_date": "01-Jan-2013",
+    "stamp_duty": "0.005% (from July 1st, 2020)",
+    "isin": "INF179KA1RW5",
+    "groww_scheme_code": "INF179KA1RW5",
+    "fund_manager": "Chirag Setalvad, Gopal Agrawal, Harish Bihani, Bhagyesh Kagalkar"
+  }
+}
