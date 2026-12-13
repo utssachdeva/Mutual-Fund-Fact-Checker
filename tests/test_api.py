@@ -56,6 +56,24 @@ def test_ask_endpoint_wraps_pipeline() -> None:
             mock_ask.assert_called_once()
 
 
+def test_ask_endpoint_maps_empty_index_to_503() -> None:
+    with (
+        patch.object(api_main, "_get_store", return_value=object()),
+        patch.object(
+            api_main,
+            "ask",
+            side_effect=RuntimeError("Vector index is empty"),
+        ),
+    ):
+        with _client() as client:
+            res = client.post(
+                "/api/ask",
+                json={"query": "What is the expense ratio of HDFC Large Cap Fund?"},
+            )
+            assert res.status_code == 503
+            assert "index" in res.json()["detail"].lower()
+
+
 def test_refresh_endpoint() -> None:
     fake_result = RefreshResult(
         ok=True,

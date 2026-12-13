@@ -49,9 +49,11 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
       },
     });
   } catch {
-    throw new Error(
-      "Could not reach the FundFacts API. Start the backend with: python -m uvicorn src.api.main:app --port 8000"
-    );
+    const hint =
+      API_BASE.length > 0
+        ? "Could not reach the FundFacts API. Check that the backend is online and CORS allows this site."
+        : "Could not reach the FundFacts API. Start the backend with: python -m uvicorn src.api.main:app --port 8000";
+    throw new Error(hint);
   }
   if (!res.ok) {
     const detail = await res.text().catch(() => "");

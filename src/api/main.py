@@ -6,11 +6,12 @@ stateless JSON endpoints and CORS support for the Vercel frontend.
 
 from __future__ import annotations
 
+import logging
 import os
 from contextlib import asynccontextmanager
 from typing import Any
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
@@ -21,6 +22,8 @@ from src.rag.llm import LLMError, get_client
 from src.rag.pipeline import ask
 from src.rag.vectorstore import VectorStore, get_vector_store
 from src.ui.components import EXAMPLE_QUESTIONS, classify_visual_kind
+
+logger = logging.getLogger("fundfacts.api")
 
 _vector_store: VectorStore | None = None
 
@@ -34,12 +37,24 @@ def _get_store() -> VectorStore:
         except LLMError:
             pass
         _vector_store = get_vector_store()
+        if _vector_store.count() == 0:
+            # Fallback when the image was built without RUN index (or volume wiped).
+            from src.ingest.index import build_index
+            from src.rag.vectorstore import _cached_store
+
+            logger.warning("Vector index empty; rebuilding from chunks.jsonl")
+            build_index()
+            _cached_store.cache_clear()
+            _vector_store = get_vector_store()
     return _vector_store
 
 
 def _reset_store() -> None:
     global _vector_store
     _vector_store = None
+    from src.rag.vectorstore import _cached_store
+
+    _cached_store.cache_clear()
 
 
 def _allowed_origins() -> list[str]:
@@ -53,17 +68,14 @@ def _allowed_origins() -> list[str]:
 async def lifespan(_app: FastAPI):
     # Warm the index in the background so /health stays up even if Chroma
     # is briefly locked by another process (e.g. a leftover Streamlit run).
-    import logging
     import threading
-
-    log = logging.getLogger("fundfacts.api")
 
     def _warm() -> None:
         try:
-            _get_store()
-            log.info("Vector store warmed")
+            store = _get_store()
+            logger.info("Vector store warmed (%s chunks)", store.count())
         except Exception:
-            log.exception("Vector store warm-up failed; will retry on first ask")
+            logger.exception("Vector store warm-up failed; will retry on first ask")
 
     threading.Thread(target=_warm, name="ff-warmup", daemon=True).start()
     yield
@@ -107,12 +119,25 @@ def meta() -> dict[str, Any]:
 
 @app.post("/api/ask")
 def ask_endpoint(payload: AskRequest) -> dict[str, Any]:
-    store = _get_store()
-    response = ask(payload.query, store=store)
-    return {
-        **response,
-        "visual_kind": classify_visual_kind(response),
-    }
+    try:
+        store = _get_store()
+        response = ask(payload.query, store=store)
+        return {
+            **response,
+            "visual_kind": classify_visual_kind(response),
+        }
+    except LLMError as exc:
+        logger.exception("LLM unavailable during ask")
+        raise HTTPException(
+            status_code=503,
+            detail="The answer service is temporarily unavailable. Please try again shortly.",
+        ) from exc
+    except RuntimeError as exc:
+        logger.exception("Ask failed: %s", exc)
+        raise HTTPException(
+            status_code=503,
+            detail="The knowledge index is not ready. Please try again shortly.",
+        ) from exc
 
 
 @app.post("/api/refresh")

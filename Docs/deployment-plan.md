@@ -93,6 +93,7 @@ Mutual Fund/
    - Install `requirements.txt`
    - Pre-cache the `BAAI/bge-small-en-v1.5` Hugging Face model during build so cold starts don't re-download weights on every deploy
    - Copy `src/` and `data/`
+   - Run `python -m src.ingest.index` during the image build (Chroma under `data/index/` is gitignored, so the image must rebuild vectors from `chunks.jsonl`)
    - Start command: `uvicorn src.api.main:app --host 0.0.0.0 --port ${PORT:-8000} --workers 1`
 3. Create `railway.toml`:
    - `builder = "DOCKERFILE"`

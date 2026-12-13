@@ -19,6 +19,10 @@ RUN python -c "from sentence_transformers import SentenceTransformer; SentenceTr
 COPY src ./src
 COPY data ./data
 
+# data/index/ is gitignored — rebuild Chroma from committed chunks.jsonl so
+# Railway images always have a queryable vector store.
+RUN python -m src.ingest.index
+
 EXPOSE 8000
 
 CMD ["sh", "-c", "uvicorn src.api.main:app --host 0.0.0.0 --port ${PORT:-8000} --workers 1"]
