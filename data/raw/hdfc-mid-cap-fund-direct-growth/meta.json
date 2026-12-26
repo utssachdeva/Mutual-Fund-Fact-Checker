@@ -2,10 +2,10 @@
   "scheme_id": "hdfc-mid-cap-fund-direct-growth",
   "scheme_name": "HDFC Mid Cap Fund - Direct Growth",
   "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-  "scraped_at": "2026-12-25T12:01:12Z",
+  "scraped_at": "2026-12-26T11:32:11Z",
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "final_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-  "bytes": 509855,
+  "bytes": 509853,
   "page_path": "data/raw/hdfc-mid-cap-fund-direct-growth/page.html"
 }
